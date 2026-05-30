@@ -1,0 +1,18 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com
+Location: New York, NY
+
+Experience:
+- Backend Engineer at TechCorp (2020 - Present)
+  - Developed and maintained scalable REST APIs using Python and Django.
+  - Implemented database optimization reducing query time by 30%.
+- Junior Developer at StartUp Inc (2018 - 2020)
+  - Assisted in developing internal tools using Python and Flask.
+  - Wrote automated tests using PyTest.
+
+Education:
+B.S. in Computer Science - State University, 2018
+
+Skills:
+Python, Django, Flask, PostgreSQL, Docker, Git, AWS

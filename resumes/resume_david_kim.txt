@@ -1,0 +1,14 @@
+DAVID KIM
+Email: david.kim@email.com | Phone: 555-0234
+
+SUMMARY
+Cyber Security Analyst specializing in threat detection, incident response, and network security.
+
+EXPERIENCE
+Security Analyst - SecureNet (2023 - Present)
+- Monitored corporate networks for security breaches using SIEM tools.
+- Conducted vulnerability assessments and penetration testing on internal web apps.
+- Created incident response playbooks that reduced mitigation times.
+
+SKILLS
+Wireshark, Linux, SIEM, Splunk, Penetration Testing, Network Security

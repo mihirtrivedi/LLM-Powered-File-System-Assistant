@@ -1,0 +1,18 @@
+Jane Smith
+Data Scientist
+Email: jane.smith@data.com
+Location: San Francisco, CA
+
+Experience:
+- Senior Data Scientist at DataMinds (2021 - Present)
+  - Built predictive models using Python, scikit-learn, and TensorFlow.
+  - Led a team of 3 data analysts.
+- Data Analyst at RetailGiant (2017 - 2021)
+  - Created dashboards using Tableau.
+  - Performed data cleaning and preprocessing in pandas.
+
+Education:
+M.S. in Data Science - Tech Institute, 2017
+
+Skills:
+Python, Machine Learning, TensorFlow, Pandas, SQL, Tableau

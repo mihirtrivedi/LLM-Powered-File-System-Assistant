@@ -1,0 +1,18 @@
+Emily Clark
+Backend Developer
+Email: emily.c@java.net
+Location: Seattle, WA
+
+Experience:
+- Software Engineer at Enterprise Corp (2018 - Present)
+  - Architected microservices using Java and Spring Boot.
+  - Managed message queues using Apache Kafka.
+- Junior Developer at Financial Systems (2016 - 2018)
+  - Maintained legacy backend systems built in Java.
+  - Migrated on-premise databases to AWS RDS.
+
+Education:
+B.S. in Computer Engineering - Engineering Institute, 2016
+
+Skills:
+Java, Spring Boot, Microservices, Kafka, SQL, AWS, Kubernetes

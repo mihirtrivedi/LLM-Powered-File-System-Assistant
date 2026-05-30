@@ -1,0 +1,17 @@
+Alex Jones
+Frontend Developer
+Email: alex.j@frontend.dev
+Location: Austin, TX
+
+Experience:
+- Frontend Web Developer at WebWorks (2019 - Present)
+  - Developed responsive single-page applications using React.
+  - Improved website performance and accessibility score by 40%.
+- UI Developer at CreativeAgency (2017 - 2019)
+  - Designed interactive UI components using HTML, CSS, and JavaScript.
+
+Education:
+B.A. in Graphic Design - Arts College, 2017
+
+Skills:
+React, Python, JavaScript, HTML, CSS, Tailwind, Redux, Figma

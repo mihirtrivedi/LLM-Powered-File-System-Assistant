@@ -1,0 +1,17 @@
+Michael Brown
+Full Stack Developer
+Email: mbrown@fullstack.io
+Location: Chicago, IL
+
+Experience:
+- Full Stack Engineer at InnovateTech (2020 - Present)
+  - Built end-to-end features using Node.js for backend and React for frontend.
+  - Setup CI/CD pipelines using GitHub Actions.
+- Web Developer at CodeFactory (2018 - 2020)
+  - Developed full-stack apps with Python (Django) and Vue.js.
+
+Education:
+B.S. in Computer Science - Tech University, 2018
+
+Skills:
+JavaScript, Node.js, React, Python, Django, MongoDB, Docker, CI/CD

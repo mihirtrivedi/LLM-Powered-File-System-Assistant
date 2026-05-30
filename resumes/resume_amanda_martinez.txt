@@ -1,0 +1,14 @@
+AMANDA MARTINEZ
+Email: amanda.m@email.com | Phone: 555-0299
+
+SUMMARY
+Product Manager with a track record of launching successful SaaS mobile applications.
+
+EXPERIENCE
+Product Manager - AppVenture (2023 - Present)
+- Defined product roadmap and prioritized features based on market analytics.
+- Author of detailed PRDs (Product Requirement Documents) for engineering teams.
+- Analyzed user engagement metrics to pivot feature development.
+
+SKILLS
+Product Strategy, Roadmap Planning, Agile, Mixpanel, A/B Testing, Scrum

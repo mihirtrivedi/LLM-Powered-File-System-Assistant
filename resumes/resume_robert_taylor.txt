@@ -1,0 +1,14 @@
+ROBERT TAYLOR
+Email: robert.t@email.com | Phone: 555-0278
+
+SUMMARY
+QA Automation Engineer focused on building robust testing frameworks for web platforms.
+
+EXPERIENCE
+QA Engineer - QualityFirst (2022 - Present)
+- Developed and maintained automated UI testing suites using Selenium and Python.
+- Wrote comprehensive test plans and executed end-to-end integration tests.
+- Tracked software bugs and verified hotfixes using Jira.
+
+SKILLS
+Python, Selenium, QA Automation, Regression Testing, Jira, Postman

@@ -1,0 +1,14 @@
+SARAH JENKINS
+Email: sarah.j@email.com | Phone: 555-0211
+
+SUMMARY
+Data Engineer with 4 years of experience building robust data warehouses and ETL pipelines.
+
+EXPERIENCE
+Data Engineer - DataFlow Ltd (2022 - Present)
+- Designed and maintained enterprise data pipelines using Apache Spark and Python.
+- Migrated legacy data infrastructure to Snowflake cloud data warehouse.
+- Optimized slow-running SQL queries to improve dashboard loading times by 40%.
+
+SKILLS
+Python, SQL, Apache Spark, Snowflake, Airflow, ETL
